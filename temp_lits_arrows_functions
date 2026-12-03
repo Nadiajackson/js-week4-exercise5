@@ -1,0 +1,18 @@
+// TODO: Create a multiline string using template literals
+let direction = "Right" | "Straight" | "Left" | "U-turn";
+directions = "Right";
+directions = "Straight";
+directions = "Left";
+directions = "U-turn";
+
+function travel(direction: "Right" | "Straight" | "Left" | "U-turn") {
+  return `You are traveling ${direction}.`;
+}
+console.log(travel("Straight"));
+// TODO: Create a function that uses template literals for HTML generation
+
+
+// TODO: Convert regular functions to arrow functions
+
+// TODO: Use arrow functions with array methods
+
